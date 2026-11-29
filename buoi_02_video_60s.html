@@ -308,7 +308,10 @@
 
                 <!-- Bước AI 3 -->
                 <div class="border border-[#cbdde9] rounded-xl p-4 sm:p-5 bg-white">
-                    <h4 class="text-[#0267B1] font-extrabold mb-3">Bước AI 3 · Rút trích Shot list theo địa điểm &amp; Checklist chuẩn bị trước khi quay</h4>
+                    <h4 class="text-[#0267B1] font-extrabold mb-2">Bước AI 3 · Rút trích Shot list theo địa điểm &amp; Checklist chuẩn bị trước khi quay</h4>
+                    <div class="bg-amber-50 border-l-4 border-amber-500 px-3.5 py-2.5 rounded-r-lg mb-3 text-sm text-amber-950">
+                        <b>Lưu ý quan trọng trước khi gửi lệnh:</b> Sau khi cả nhóm đã chỉnh sửa và <b>thống nhất bảng Storyboard cuối cùng</b> (hoặc nếu mở cuộc trò chuyện AI mới), nhớ <b>dán lại bảng Storyboard đã chốt</b> vào chỗ đánh dấu trong câu lệnh rồi mới gửi. Làm vậy để Shot list và Checklist bám đúng theo bản nhóm em đã sửa, không bị lệch theo bản nháp cũ của AI.
+                    </div>
                     <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
                         <div class="bg-[#F8FBFE] border border-[#dce8f2] rounded-xl p-3.5 flex flex-col justify-between">
                             <div>
@@ -591,13 +594,19 @@ Format: Table with 6 columns: Scene | Visual & Camera Angle (Wide / Medium / Clo
 Constraints: Total duration 50–55 seconds, max 10 on-screen words per scene, total voiceover under 100 words, simple Grade 9 English, easy to film without showing faces.`;
 
                 document.getElementById('prompt-3-vi').textContent =
-`Từ bảng Storyboard 7 cảnh ở trên, hãy giúp nhóm em làm 2 việc bằng tiếng Việt:
+`Dưới đây là bảng Storyboard cuối cùng mà nhóm em đã chỉnh sửa và thống nhất:
+[Dán bảng Storyboard nhóm em đã chốt vào đây]
+
+Dựa đúng trên bảng Storyboard đã chốt ở trên, hãy giúp nhóm em làm 2 việc bằng tiếng Việt:
 1) Gom các cảnh quay theo từng địa điểm thành bảng Shot list để nhóm tự quay một lượt nhanh gọn, không bị sót cảnh.
 2) Lập bảng Checklist chuẩn bị trước khi bấm máy (đạo cụ cần mang, ánh sáng tự nhiên, giữ yên tĩnh/lồng tiếng riêng, kê chắc điện thoại, bảo vệ quyền riêng tư và phương án dự phòng bằng ảnh tĩnh).
 Định dạng: 2 bảng gọn rõ, ngắn gọn, dễ làm cho học sinh lớp 9.`;
 
                 document.getElementById('prompt-3-en').textContent =
-`Based on the 7-scene storyboard above, do two tasks for our student team:
+`Below is the finalized storyboard table that our group has edited and agreed on:
+[Paste your group's finalized storyboard table here]
+
+Based strictly on the finalized storyboard above, do two tasks for our student team:
 1) Group all scenes by filming location into a compact Shot List so we can film smoothly without missing scenes.
 2) Create a Pre-shoot Preparation Checklist (props, natural lighting, quiet time, phone stability, privacy-friendly hand/object shots, backup plan using still photos).
 Format: Two clean tables. Keep each item short and practical for Grade 9 students.`;
