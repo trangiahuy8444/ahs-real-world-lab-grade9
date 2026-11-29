@@ -3,23 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bài Mẫu Minh Họa Buổi 2: Kế Hoạch Tiền Kỳ Video 60 Giây</title>
+<title>Bài Mẫu Buổi 2: Kế Hoạch Tiền Kỳ Video 60s "Offline 20"</title>
 <style>
   * { box-sizing: border-box; }
   body { font: 16px/1.65 system-ui, -apple-system, sans-serif; color: #123047; margin: 0; padding: 20px 28px; background: #f8fbfe; }
   header { border-bottom: 3px solid #0267b1; padding-bottom: 12px; margin-bottom: 18px; }
   header p { margin: 0; font-weight: 700; color: #0267b1; font-size: 14px; text-transform: uppercase; letter-spacing: 0.04em; }
   h1 { font-size: 26px; color: #0c3860; margin: 6px 0 0; }
-  h2 { font-size: 18px; color: #0267b1; margin: 22px 0 8px; }
+  h2 { font-size: 18px; color: #0267b1; margin: 0 0 10px; }
   section { background: #fff; border: 1px solid #cbdde9; border-radius: 10px; padding: 16px 18px; margin: 16px 0; break-inside: avoid; }
   .warn { padding: 14px 16px; background: #fff4d6; border-left: 5px solid #c28a1b; border-radius: 6px; font-size: 15px; }
   .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 14px 0; }
-  a.btn, button { display: inline-flex; align-items: center; font: inherit; font-weight: 700; background: #0267b1; color: #fff; padding: 10px 18px; border: 0; border-radius: 8px; cursor: pointer; text-decoration: none; min-height: 44px; }
-  button.secondary { background: #fff; color: #0267b1; border: 2px solid #0267b1; }
+  a.btn, button { display: inline-flex; align-items: center; font: inherit; font-weight: 700; background: #0267b1; color: #fff; padding: 10px 16px; border: 0; border-radius: 8px; cursor: pointer; text-decoration: none; min-height: 44px; }
+  a.btn.secondary, button.secondary { background: #fff; color: #0267b1; border: 2px solid #0267b1; }
   .table-scroll { overflow-x: auto; }
   table { border-collapse: collapse; width: 100%; min-width: 680px; }
   th, td { border: 1px solid #9ab9d0; padding: 8px 10px; vertical-align: top; text-align: left; }
   th { background: #eaf4fc; color: #0c3860; font-size: 15px; }
+  .brand-row { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; }
+  .swatch { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border: 1px solid #cbdde9; border-radius: 6px; font-weight: 700; font-size: 14px; margin-right: 6px; }
+  .dot { width: 16px; height: 16px; border-radius: 4px; display: inline-block; }
+  .chain { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 14px; font-weight: 700; margin-top: 8px; }
+  .chain span { background: #eaf4fc; color: #0267b1; padding: 4px 10px; border-radius: 6px; border: 1px solid #cbdde9; }
   @media print {
     body { padding: 0; background: #fff; font-size: 11pt; }
     .controls, .warn { display: none; }
@@ -31,60 +36,76 @@
 </head>
 <body>
 <header>
-  <p>Trường Quốc tế Á Châu • Real World Lab Khối 9 • Bài mẫu tham khảo</p>
-  <h1>Bài Mẫu Minh Họa: Kế Hoạch Tiền Kỳ Video 60 Giây ("Found It, Return It")</h1>
+  <p>Trường Quốc tế Á Châu • Real World Lab Khối 9 • Buổi 2 (Video 60 giây)</p>
+  <h1>Bài Mẫu Minh Họa Buổi 2: Kế Hoạch Quay Video 60 Giây "Offline 20"</h1>
 </header>
 
 <div class="warn">
-  <b>Lưu ý:</b> Đây là bài mẫu tưởng tượng để em xem cách viết góc máy, tách Shot list và ghi Nhật ký AI. <b>Nhóm em tự nghĩ chủ đề và nội dung riêng, tuyệt đối không nộp nguyên mẫu này.</b>
+  <b>Bài mẫu xuyên suốt cùng dự án "Offline 20" (Buổi 0 → Buổi 1 → Buổi 2):</b> Em hãy quan sát cách nhóm chuyển hóa thông điệp từ Podcast Buổi 1 thành kịch bản hình ảnh ngắn 54 giây, vẫn dùng đúng logo và bộ màu thương hiệu của Buổi 0. <b>Nhóm em tự làm nội dung riêng của mình, không nộp nguyên mẫu này.</b>
 </div>
 
 <div class="controls">
   <a href="mau_02_video_60s.html" class="btn">Mở bản mẫu trống để điền</a>
+  <a href="vi_du_00_dinh_huong.html" class="btn secondary">← Xem Mẫu Buổi 0 (Brand Kit)</a>
+  <a href="vi_du_01_podcast.html" class="btn secondary">← Xem Mẫu Buổi 1 (Podcast)</a>
   <button type="button" class="secondary" onclick="window.print()">In / Lưu PDF</button>
 </div>
 
 <section>
-  <h2>A. Thông tin nhóm &amp; Phân vai</h2>
-  <p><b>Lớp / Nhóm / Dự án mẫu:</b> 9/20 – Nhóm mẫu – Dự án <i>Found It, Return It</i> (Kế thừa thông điệp trung thực học đường).</p>
+  <h2>A. Bộ nhận diện thương hiệu &amp; Mạch liên kết từ Buổi 0 và Buổi 1</h2>
+  <div class="brand-row">
+    <img src="../assets/offline20_logo.png" alt="Logo mẫu Offline 20" style="width:92px;height:92px;object-fit:contain;border:1px solid #cbdde9;border-radius:10px;padding:6px">
+    <div style="flex:1;min-width:260px">
+      <p style="margin:0 0 6px"><b>Dự án:</b> 9/21 – Nhóm 3 – <b>Offline 20</b> | <b>Slogan:</b> <i>"Look up. Play more."</i></p>
+      <div>
+        <span class="swatch"><span class="dot" style="background:#0062B1"></span> #0062B1 (Nền cảnh kết &amp; khung chữ)</span>
+        <span class="swatch"><span class="dot" style="background:#F5A623"></span> #F5A623 (Từ khóa nhấn mạnh)</span>
+      </div>
+      <div class="chain">
+        <span>Buổi 0: Brief &amp; Logo Offline 20</span> →
+        <span>Buổi 1: Podcast 25/28 HS dùng ĐT</span> →
+        <span>Buổi 2: Video 60s "Look up. Play more."</span>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section>
-  <h2>B. Thông điệp &amp; Ý tưởng gốc (trước khi dùng AI)</h2>
+  <h2>B. Thông điệp &amp; Ý tưởng gốc (chốt trước khi mở AI)</h2>
   <div class="table-scroll">
     <table>
       <tbody>
-        <tr><th style="width:30%">Chủ đề</th><td>Kindness &amp; Honesty at School (Trả lại đồ nhặt được)</td></tr>
-        <tr><th>Người xem mục tiêu</th><td>Học sinh lớp 8–9</td></tr>
-        <tr><th>Thông điệp 1 câu</th><td><i>"If it's not yours, give it back."</i></td></tr>
-        <tr><th>Ý tưởng hình ảnh gốc</th><td>Không quay mặt ai, chỉ quay bàn tay và một bình nước bỏ quên trên ghế đá để giữ quyền riêng tư và dễ tự quay.</td></tr>
+        <tr><th style="width:28%">Chủ đề kế thừa từ Buổi 1</th><td>Digital wellbeing — Reducing phone distraction during school break time</td></tr>
+        <tr><th>Người xem mục tiêu</th><td>Grade 8 and Grade 9 students</td></tr>
+        <tr><th>Thông điệp 1 câu</th><td><i>"Put your phone down for 20 minutes and play with your friends."</i></td></tr>
+        <tr><th>Ý tưởng hình ảnh gốc</th><td><b>Viết &amp; quay mới (không dùng lại file Podcast):</b> chỉ quay bàn tay, đồng hồ đếm 20 phút, chiếc điện thoại đặt úp và bộ trò chơi giờ ra chơi để bảo vệ quyền riêng tư và dễ tự quay.</td></tr>
       </tbody>
     </table>
   </div>
 </section>
 
 <section>
-  <h2>C. Storyboard 7 cảnh (Tổng thời lượng: 52 giây)</h2>
+  <h2>C. Storyboard 7 cảnh (Tổng thời lượng: 54 giây • Khung dọc 9:16)</h2>
   <div class="table-scroll">
     <table>
       <thead>
         <tr>
           <th style="width:9%">Cảnh</th>
-          <th style="width:25%">Hình ảnh &amp; Góc máy</th>
+          <th style="width:24%">Hình ảnh &amp; Góc máy</th>
           <th style="width:17%">Bối cảnh &amp; Đạo cụ</th>
-          <th style="width:27%">Lời thoại / Chữ tiếng Anh</th>
+          <th style="width:28%">Lời thoại / Chữ tiếng Anh</th>
           <th style="width:14%">Âm thanh</th>
           <th style="width:8%">Giây</th>
         </tr>
       </thead>
       <tbody>
-        <tr><td><b>1 (Hook)</b></td><td><b>Cận cảnh:</b> Một bình nước bỏ quên nằm một mình trên ghế đá.</td><td>Ghế đá sân trường; bình nước có dán tên ở đáy</td><td>Chữ: <i>"Whose is this?"</i></td><td>Im lặng, 1 tiếng "ting"</td><td>4</td></tr>
-        <tr><td><b>2</b></td><td><b>Trung cảnh (chỉ quay tay):</b> Một bàn tay nhặt bình nước lên, xoay nhẹ.</td><td>Ghế đá sân trường</td><td>Lời: <i>"It's just a bottle. Nobody will know."</i></td><td>Nhạc nền nhẹ</td><td>6</td></tr>
-        <tr><td><b>3</b></td><td><b>Trung cảnh (không lộ mặt):</b> Bàn tay khác lục cặp sách và hộc bàn tìm kiếm.</td><td>Bàn học trong lớp; cặp sách, vở</td><td>Chữ: <i>"Someone is looking for it."</i></td><td>Nhạc nền nhẹ</td><td>8</td></tr>
-        <tr><td><b>4</b></td><td><b>Cận cảnh:</b> Lật đáy bình nước thấy mảnh giấy ghi tên nhỏ.</td><td>Ghế đá sân trường (quay liền với Cảnh 1, 2)</td><td>Chữ: <i>"Their name is on it."</i></td><td>Nhạc nền</td><td>9</td></tr>
-        <tr><td><b>5</b></td><td><b>Trung cảnh:</b> Bàn tay đặt bình nước ngay ngắn vào hộp đồ thất lạc của lớp.</td><td>Góc lớp học; hộp giấy ghi "Lost &amp; Found"</td><td>Lời: <i>"Two minutes. One honest choice."</i></td><td>Nhạc rõ hơn</td><td>10</td></tr>
-        <tr><td><b>6</b></td><td><b>Cận cảnh:</b> Bàn tay vẽ nhanh mặt cười lên tờ giấy nhớ dán cạnh hộp.</td><td>Góc lớp học</td><td>Lời: <i>"Small acts build a school we trust."</i></td><td>Nhạc nền</td><td>8</td></tr>
-        <tr><td><b>7 (Kết)</b></td><td><b>Đồ họa (CapCut/Canva):</b> Nền xanh Á Châu + logo nhóm + lời kêu gọi.</td><td>Tạo trực tiếp trên CapCut / Canva</td><td>Chữ lớn: <i>"If it's not yours, give it back."</i></td><td>Nhạc nhỏ dần</td><td>7</td></tr>
+        <tr><td><b>1 (Hook)</b></td><td><b>Cận cảnh:</b> Đồng hồ điểm giờ ra chơi; 4 đôi tay cùng cúi lướt màn hình điện thoại im phăng phắc.</td><td>Ghế đá sân trường; 2–3 điện thoại tắt màn hình/giả lập</td><td>Chữ lớn màu #F5A623: <i>"25 out of 28. All eyes down."</i></td><td>Tiếng chuông trường + tiếng "ting" thông báo</td><td>4</td></tr>
+        <tr><td><b>2</b></td><td><b>Trung cảnh (không lộ mặt):</b> Đôi tay cầm điện thoại lướt nhanh, đồng hồ tua nhanh mất 15 phút.</td><td>Bàn học / ghế đá</td><td>Lời: <i>"Just five minutes... and your whole break is gone."</i></td><td>Nhịp tích tắc đồng hồ + nhạc nền nhẹ</td><td>7</td></tr>
+        <tr><td><b>3</b></td><td><b>Cận cảnh:</b> Một bàn tay dứt khoát nhấn nút khóa màn hình và đặt úp điện thoại vào trong cặp sách.</td><td>Bàn học trong lớp; cặp sách</td><td>Chữ: <i>"Try a 20-minute switch."</i></td><td>Tiếng khóa màn hình "tách"</td><td>7</td></tr>
+        <tr><td><b>4</b></td><td><b>Trung cảnh:</b> Bàn tay đặt bộ cờ vua / cầu lông lên bàn, bạn thứ hai đặt tay vỗ vai rủ chơi cùng.</td><td>Bàn đá sân trường; vợt cầu lông / bộ cờ</td><td>Lời: <i>"Leave the screen. Pick up a real moment."</i></td><td>Nhạc nền vui tươi hơn (20%)</td><td>9</td></tr>
+        <tr><td><b>5</b></td><td><b>Toàn cảnh (chỉ thấy từ vai trở xuống hoặc bóng đổ):</b> Nhóm bạn đánh cầu / chơi cờ cười nói vui vẻ.</td><td>Sân trường giờ ít người</td><td>Chữ: <i>"More movement. Real laughter."</i></td><td>Tiếng cười tự nhiên + nhạc nền</td><td>10</td></tr>
+        <tr><td><b>6</b></td><td><b>Cận cảnh:</b> Đồng hồ hẹn giờ báo hết 20 phút, cả nhóm chạm tay ăn mừng (High-five).</td><td>Sân trường</td><td>Lời: <i>"Put your phone down for 20 minutes and play with your friends."</i></td><td>Nhạc cao trào nhẹ</td><td>9</td></tr>
+        <tr><td><b>7 (Kết)</b></td><td><b>Đồ họa CapCut/Canva:</b> Nền xanh <b>#0062B1</b>, Logo <b>Offline 20</b>, Slogan màu <b>#F5A623</b>.</td><td>Làm trực tiếp trên CapCut / Canva</td><td>Chữ: <i>"Look up. Play more."</i> + Logo Offline 20</td><td>Nhạc nhỏ dần, hết ở 0:54</td><td>8</td></tr>
       </tbody>
     </table>
   </div>
@@ -98,8 +119,8 @@
         <tr><th>Địa điểm tự quay</th><th>Các cảnh quay liền nhau</th><th>Người xuất hiện</th><th>Đạo cụ &amp; Thiết bị</th><th>Ánh sáng / Tiếng ồn</th></tr>
       </thead>
       <tbody>
-        <tr><td>1. Ghế đá sân trường</td><td>Cảnh 1, 2, 4 (quay một lượt trong 10 phút)</td><td>Chỉ quay tay bạn A (đã đồng ý)</td><td>Bình nước dán nhãn tên; điện thoại kê trên cặp sách</td><td>Quay giờ ít người qua lại; thu âm lời thoại riêng ở nhà</td></tr>
-        <tr><td>2. Góc bàn học trong lớp</td><td>Cảnh 3, 5, 6</td><td>Chỉ quay tay bạn A và bạn B (đã đồng ý)</td><td>Cặp sách, hộp "Lost &amp; Found", giấy nhớ, bút</td><td>Mở cửa sổ lấy sáng tự nhiên</td></tr>
+        <tr><td>1. Ghế đá sân trường</td><td>Cảnh 1, 4, 5, 6 (quay 1 lượt trong 15 phút)</td><td>Chỉ quay tay và dáng từ vai trở xuống (đã đồng ý)</td><td>Điện thoại phụ, vợt cầu lông, đồng hồ, điện thoại kê trên balo</td><td>Quay sáng sớm đủ sáng; thu âm lời đọc riêng ở phòng kín</td></tr>
+        <tr><td>2. Bàn học trong lớp</td><td>Cảnh 2, 3</td><td>Chỉ quay bàn tay bạn A</td><td>Cặp sách, điện thoại</td><td>Mở cửa sổ lấy sáng tự nhiên</td></tr>
       </tbody>
     </table>
   </div>
@@ -110,15 +131,15 @@
   <div class="table-scroll">
     <table>
       <thead>
-        <tr><th>Bước dùng AI</th><th>Câu lệnh rút gọn</th><th>Ý chính AI gợi ý</th><th>Nhóm đã sửa lại gì?</th></tr>
+        <tr><th>Bước dùng AI</th><th>Câu lệnh rút gọn</th><th>Ý chính AI gợi ý</th><th>Nhóm đã kiểm chứng &amp; sửa gì?</th></tr>
       </thead>
       <tbody>
-        <tr><td>1. Hook &amp; Storyboard</td><td>Xin 5 hook 3s và bảng 7 cảnh quay tay/đồ vật ở trường</td><td>AI gợi ý cảnh 1 quay cả nhóm học sinh nói chuyện ngoài cổng trường, tổng 65 giây</td><td>Nhóm bỏ cảnh ngoài cổng trường (ồn, khó quay) → đổi sang cảnh hộp "Lost &amp; Found" trong lớp và rút gọn còn 52 giây.</td></tr>
-        <tr><td>2. Soát tiếng Anh</td><td>Kiểm tra ngữ pháp &amp; độ dài 4 câu thoại lớp 9</td><td>Gợi ý sửa câu "Small acts make a trustworthy school" → "Small acts build a school we trust."</td><td>Chấp nhận câu ngắn gọn hơn, đọc thử bấm giờ hết 18 giây đọc + khoảng nghỉ = vừa 52s.</td></tr>
+        <tr><td>1. Hook &amp; Storyboard</td><td>Xin 5 hook 3s và Storyboard 7 cảnh cho dự án Offline 20</td><td>AI gợi ý cảnh quay cận mặt học sinh phỏng vấn ngoài cổng trường, dài 65 giây</td><td>Nhóm đổi sang quay tay, balo và cầu lông để không lộ mặt; cắt gọn còn 54 giây; ghép số liệu 25/28 từ quan sát thật ở Buổi 0.</td></tr>
+        <tr><td>2. Shot list &amp; Soát tiếng Anh</td><td>Tách Shot list theo 2 địa điểm và rút gọn 4 câu lời thoại dưới 50s</td><td>Gợi ý câu "Pick up a real moment" ngắn gọn hơn câu gốc dài 14 từ</td><td>Đọc thử bấm giờ toàn bài hết 19 giây đọc + khoảng nghỉ = vừa khít 54 giây; kiểm tra lại chính tả phụ đề.</td></tr>
       </tbody>
     </table>
   </div>
-  <p style="margin-top:10px"><b>Khai báo AI:</b> AI (Gemini) đã hỗ trợ phác thảo cấu trúc 7 cảnh và rút gọn câu tiếng Anh; nhóm tự chốt ý tưởng quay tay/đồ vật không lộ mặt, đổi bối cảnh phù hợp lớp học và chỉnh tổng thời lượng còn 52 giây.</p>
+  <p style="margin-top:10px"><b>Khai báo AI:</b> AI (ChatGPT) hỗ trợ gợi ý hook và rút gọn lời thoại tiếng Anh; nhóm tự giữ nguyên bộ nhận diện <b>Offline 20</b> (#0062B1, #F5A623, logo), tự thiết kế cảnh quay tay/đồ vật không lộ mặt và tự dựng trên CapCut.</p>
 </section>
 </body>
 </html>
